@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — FilmCrown</title>
+  <style>
+    :root { color-scheme: dark; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif; background: #0B0B0D; color: #EFECE5; margin: 0; padding: 40px 20px; line-height: 1.7; }
+    main { max-width: 720px; margin: 0 auto; background: #151517; border: 1px solid #2A2A2F; border-radius: 16px; padding: 30px; }
+    h1 { margin-top: 0; font-size: 24px; }
+    h2 { font-size: 17px; color: #D49A52; margin-top: 24px; }
+    p, li { color: #D3D1CB; font-size: 15px; }
+    a { color: #D49A52; }
+    .meta { color: #9E9EA8; font-size: 13px; margin-bottom: 20px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy / 隐私政策</h1>
+    <p class="meta">Effective Date: December 17, 2026 · App: FilmCrown (iOS &amp; watchOS)</p>
+
+    <h2>1. Overview · 概述</h2>
+    <p>FilmCrown is designed as an on-device analog film photography logger. We do not operate developer-owned backend servers, do not require account registration, and do not embed third-party advertising or analytics tracking SDKs.</p>
+    <p>FilmCrown 是一款纯本地胶片摄影曝光记录工具。我们不设立自有后端服务器，无需注册账号，亦未集成任何第三方广告或数据分析追踪 SDK。</p>
+
+    <h2>2. Data Stored on Your Devices · 本地数据</h2>
+    <ul>
+      <li><strong>Film Rolls &amp; Exposure Logs:</strong> Film stock, camera/lens info, aperture, shutter speed, notes, timestamps, and optional coordinates are stored locally on your iPhone and Apple Watch using Apple SwiftData and App Group UserDefaults, and synced directly between your paired iPhone and Apple Watch via Apple WatchConnectivity.</li>
+      <li><strong>Photos Library Access:</strong> When you import scanned film photos or save EXIF-tagged scans / border exports, all image processing occurs locally on your device. FilmCrown only reads the specific photos you pick via Apple's system PhotosPicker and writes exported images when you explicitly request saving.</li>
+    </ul>
+
+    <h2>3. Location Services · 定位服务</h2>
+    <p>With your optional "While Using the App" permission, FilmCrown records a single on-demand GPS coordinate when you log a frame so your scans can include GPS EXIF metadata and appear on your photo map. When you view place names or search for locations, coordinates or search queries are sent directly to Apple's MapKit and CoreLocation geocoding services subject to <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. You may deny or revoke Location permission at any time in iOS/watchOS Settings and still use all core logging features.</p>
+
+    <h2>4. In-App Purchases · 应用内购买</h2>
+    <p>Purchases and subscriptions are processed exclusively by Apple via StoreKit and the App Store. FilmCrown does not collect or store your payment information.</p>
+
+    <h2>5. Data Deletion · 数据删除</h2>
+    <p>Because all data is stored locally on your devices, you can delete individual frames or film rolls at any time inside FilmCrown, or permanently erase all app data by uninstalling the app from your iPhone and Apple Watch.</p>
+
+    <h2>6. Contact · 联系方式</h2>
+    <p>If you have any privacy questions, please reach us via our <a href="support.html">Support page</a> or open an issue at <a href="https://github.com/oneByteZx/filmcrown-site/issues">github.com/oneByteZx/filmcrown-site</a>.</p>
+  </main>
+</body>
+</html>
